@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "request_id",
+    "invoice_id",
+    "status"
+  ],
+  "used": [
+    "request_id",
+    "status"
+  ]
+}
